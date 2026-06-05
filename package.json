@@ -1,0 +1,14 @@
+{
+  "name": "affordmed-logs",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node logs.js",
+    "dev": "nodemon logs.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
